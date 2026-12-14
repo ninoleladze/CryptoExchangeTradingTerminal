@@ -1,5 +1,7 @@
 # Crypto Exchange Trading Terminal
 
+[![Build](https://github.com/ninoleladze/CryptoExchangeTradingTerminal/actions/workflows/build.yml/badge.svg)](https://github.com/ninoleladze/CryptoExchangeTradingTerminal/actions/workflows/build.yml)
+
 A colorful console simulation of a crypto exchange terminal, written in C# (.NET 10). The user logs in with a password and a 2FA code, then manages a demo portfolio of BTC, ETH, SOL, BNB, XRP and USDT from a menu of trading and account actions.
 
 Built as a practice project for C# fundamentals: variables and types, conditions, loops, `switch`, input validation and console formatting.
